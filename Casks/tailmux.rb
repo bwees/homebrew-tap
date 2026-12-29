@@ -1,7 +1,7 @@
 cask "tailmux" do
-  # renovate: tag=mac-v2.2.0
-  version "2.2.0"
-  sha256 "0f1531ac6214888d68fe745b1753c09de16379e3687deaf4e1add6b698a89803"
+  # renovate: tag=mac-v2.2.0.1
+  version "2.2.0.1"
+  sha256 "7ecc84821c6cf839709d7b554b45bae39f75de6a0b521587fb867d74e50a3fd7"
 
   url "https://github.com/bwees-forks/tailmux/releases/download/mac-v#{version}/Tailmux.dmg"
   name "tailmux"
@@ -18,8 +18,8 @@ cask "tailmux" do
   depends_on arch: :arm64
   depends_on macos: :ventura
 
-  app "TailmuxBar.app"
-  binary "#{appdir}/TailmuxBar.app/Contents/MacOS/tailmux"
+  app "tailmux.app"
+  binary "#{appdir}/tailmux.app/Contents/MacOS/tailmux"
 
   uninstall quit: "com.github.growlyx.tailmux.bar"
 

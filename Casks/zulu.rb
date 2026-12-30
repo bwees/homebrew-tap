@@ -1,7 +1,7 @@
 cask "zulu" do
-  # renovate: tag=zulu-v1.24.4
-  version "1.24.4"
-  sha256 "fa5265318b6aed2a98093fbfb83cb64b68ad536a633efff636d63c7f395bf051"
+  # renovate: tag=zulu-v1.25.0
+  version "1.25.0"
+  sha256 "d860d5edee3cc614ab040846c9b03a78e90e697b3b857dae49abd8545bf760c3"
 
   url "https://github.com/slop-place/zulu/releases/download/zulu-v#{version}/Zulu.dmg"
   name "Zulu"
